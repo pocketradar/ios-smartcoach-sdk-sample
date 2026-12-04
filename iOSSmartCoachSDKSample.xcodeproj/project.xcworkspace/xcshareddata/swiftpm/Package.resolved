@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/pocketradar/smartcoach-ios-sdk",
       "state" : {
-        "revision" : "9169629ee184110cfdeea5e28d1ef307d7311a77",
-        "version" : "0.1.0-beta.7"
+        "revision" : "f8f6b4d3ffc604cd5629626882d47ad72340cc33",
+        "version" : "0.3.0-beta.1"
       }
     }
   ],
