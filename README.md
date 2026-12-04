@@ -6,7 +6,7 @@ This repository contains a sample app demonstrating how to integrate and use the
 
 ## Requirements
 
-- Xcode 26.0 or later (the SDK package manifest uses Swift tools 6.2)
+- Xcode 26.4 or later
 - An iOS 18.0 or later **physical device** for live scanning and measuring — the app
   builds and runs on the Simulator, but Bluetooth is unavailable there
 - A valid Pocket Radar API key
@@ -20,6 +20,10 @@ demonstrating the SDK's canonical integration pattern:
   driven by the view's `.task` modifier — all UI state derives from the stream
 - Scanning, connecting, live speed streaming, and disconnecting, with the
   wait-for-`.connected` sequencing the SDK requires
+- Readings with their direction, velocity type, and (on SmartCoach 2) tilt, including
+  measuring that was started on the radar itself
+- Radar settings — measurement unit, speed range, sensitivity (SmartCoach 1), and
+  privacy mode (SmartCoach 2) — each shown only where the connected radar supports it
 - Error surfacing via the `.disconnected(error)` state and thrown `SmartCoachError`s
 
 ## Getting an API Key
